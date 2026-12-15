@@ -84,3 +84,7 @@ Each analysis script prints the numbers quoted in the note; `run_all.sh` saves t
 ## Citation
 
 If you use this code or the released table, please cite *[reference]*.
+
+## Licence
+
+MIT; see `LICENSE`.
