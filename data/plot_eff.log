@@ -1,0 +1,6 @@
+LZ230616: E_rec = 247.2 keV (LZ: 248)
+NEST true  : 50% at  272.0 keV, 80->20%  251.7- 295.3 keV (width  43.7)
+LZ Fig. S2 : 50% at  270.4 keV, 80->20%  262.0- 279.1 keV (width  17.1)
+mixed true : 50% at  271.8 keV, 80->20%  263.3- 280.5 keV (width  17.3)
+NEST rec   : 50% at  272.2 keV, 80->20%  271.3- 273.4 keV (width   2.1)
+wrote figures/fig_eff.pdf

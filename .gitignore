@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# simulation outputs (large; regenerate with sim_*.py or download, see README)
+data/flat_events/
+data/*.npz
+data/nest_scan_*.csv
+# Slurm logs
+sim_*.log

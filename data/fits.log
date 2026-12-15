@@ -1,0 +1,8 @@
+analysis         best m [GeV]  best delta  TS(1 TeV, 350) | 1 TeV: best delta  68% range  95% range | 68% / 95% mass range (1 dof) [GeV]
+NEST S1–S2              376      330.0         1.16     |    362.5  332.5-375.0  190.0-382.5 | 316-100000 / 266-100000
+LZ NR curve             422      340.0         1.84     |    377.5  345.0-387.5  220.0-392.5 | 355-100000 / 282-100000
+NEST NR curve           422      340.0         1.80     |    367.5  345.0-377.5  217.5-390.0 | 355-100000 / 282-100000
+NEST S1–S2       event weight relative to its peak: 280 keV 0.055, 300 keV 0.006, 330 keV 0.0001; peak at 230.5 keV
+LZ NR curve      event weight relative to its peak: 280 keV 0.072, 300 keV 0.000, 330 keV 0.0000; peak at 244.5 keV
+NEST NR curve    event weight relative to its peak: 280 keV 0.178, 300 keV 0.026, 330 keV 0.0007; peak at 242.5 keV
+wrote data/fits_endo.npz, data/lz_roi_nest_EFT2024.csv, figures/fig_kernel.pdf, figures/fig_fits.pdf

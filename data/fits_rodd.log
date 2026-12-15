@@ -1,0 +1,12 @@
+m_chi = 1100 GeV; sigma_n = G_F^2 mu^2/(2 pi) = 7.430e-39 cm^2 (G_F^2 mu^2/(8 pi) = 1.857e-39)
+rate at the mean v_E instead of the annual average: N_ROI = 1 at delta = 369.4 keV (LZ eff), 370.0 keV (NEST eff)
+check against Rodd et al.: N_ROI(LZ eff, delta = 350 keV) = 69.8 (Rodd: ~79)
+LZ Fig. S2 efficiency   : N_ROI = 1 at delta = 375.7 keV; FC 68% -> 371.1-379.5 keV; N_SB (Rodd box) 4.96 [3.26-7.72], N_SB (NEST) 4.58 [3.01-7.13]
+NEST EFT2024 efficiency : N_ROI = 1 at delta = 376.2 keV; FC 68% -> 371.4-380.4 keV; N_SB (Rodd box) 4.71 [2.93-7.53], N_SB (NEST) 4.34 [2.70-6.95]
+  with sigma_n = G_F^2 mu^2/(8 pi): N_ROI = 1 at delta = 369.2 keV (lz)
+  with sigma_n = G_F^2 mu^2/(8 pi): N_ROI = 1 at delta = 369.5 keV (nest)
+fixed-sigma likelihood (count + event), m_chi = 1.1 TeV:
+  NEST S1-S2     best delta 376.00 keV, 68% (TS<1) 372.25-380.50, N_ROI at best 1.04
+  LZ NR curve    best delta 376.25 keV, 68% (TS<1) 372.50-380.50, N_ROI at best 0.87
+  NEST NR curve  best delta 376.25 keV, 68% (TS<1) 372.50-381.00, N_ROI at best 0.98
+wrote figures/fig_rodd.pdf

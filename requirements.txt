@@ -1,0 +1,6 @@
+# Tested with Python 3.12, numpy 2.5, scipy 1.18, matplotlib 3.11.
+# nestpy is only needed for the simulations (sim_*.py); pin it, since the results depend on the NEST version.
+numpy
+scipy
+matplotlib
+nestpy==2.1.3
